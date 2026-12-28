@@ -702,23 +702,23 @@
             }
         }
 
-        /* 안산한바퀴 */
+        /* 체험형 프로젝트 */
         #projects { scroll-margin-top: 4rem }
         #project-screen h2[tabindex="-1"]:focus { outline: none }
-        #project-screen:has(.ansan-case:not([hidden])) { padding-top: clamp(28px, 5vh, 56px) }
-        .project-page:has(.ansan-case:not([hidden])) { max-width: 940px }
-        .ansan-case .label { margin-top: 25px }
-        .project-page .ansan-case h2 { margin: 15px 0 27px }
-        .project-page .ansan-case .detail { padding: clamp(20px, 3.2vw, 36px) }
+        #project-screen:has(.showcase-case:not([hidden])) { padding-top: clamp(28px, 5vh, 56px) }
+        .project-page:has(.showcase-case:not([hidden])) { max-width: 940px }
+        .showcase-case .label { margin-top: 25px }
+        .project-page .showcase-case h2 { margin: 15px 0 27px }
+        .project-page .showcase-case .detail { padding: clamp(20px, 3.2vw, 36px) }
         #about > img { max-width: 100%; height: auto }
-        .ansan-project {
+        .showcase-project {
             display: grid;
             grid-template-columns: 1fr 33%;
             align-items: center;
             gap: 1.5rem;
             word-break: keep-all;
         }
-        .ansan-project img {
+        .showcase-project img {
             display: block;
             width: 100%;
             height: auto;
@@ -726,15 +726,15 @@
             object-fit: cover;
             border-radius: 10px;
         }
-        .ansan-project .more { font: 600 14px/1.5 Pretendard, Arial, sans-serif }
-        .ansan-case {
+        .showcase-project .more { font: 600 14px/1.5 Pretendard, Arial, sans-serif }
+        .showcase-case {
             --sea: #00756e;
             word-break: keep-all;
             overflow-wrap: anywhere;
         }
-        .ansan-case .detail-head { align-items: center }
-        .ansan-case .badge { color: var(--sea); background: #e5f7f5 }
-        .ansan-case .trip {
+        .showcase-case .detail-head { align-items: center }
+        .showcase-case .badge { color: var(--sea); background: #e5f7f5 }
+        .showcase-case .trip {
             margin-top: 1.6rem;
             display: grid;
             grid-template-columns: 43% 1fr;
@@ -856,9 +856,9 @@
         .travel-card a { flex: 1; background: var(--sea); text-align: center; color: white }
         .travel-card a:hover { background: #035c58 }
         .travel-card button:hover { background: #dfe6ee }
-        .ansan-case .stack { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 1.6rem }
+        .showcase-case .stack { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 1.6rem }
         @media (max-width: 760px) {
-            .ansan-case .trip { grid-template-columns: minmax(0, 1fr) }
+            .showcase-case .trip { grid-template-columns: minmax(0, 1fr) }
             .trip-visual img { max-height: 210px; min-height: 0; aspect-ratio: 2.2; flex: none }
             .trip-caption { padding: 16px 18px }
             .trip-caption strong { font-size: 20px }
@@ -866,10 +866,10 @@
             .trip li { padding: 4px 0 }
         }
         @media (max-width: 600px) {
-            .ansan-project { grid-template-columns: minmax(0,1fr); gap: 19px }
-            .ansan-project img { order: -1; aspect-ratio: 2 }
-            .ansan-case .trip { margin-inline: -8px }
-            .ansan-case .detail-head .meta { line-height: 1.6 }
+            .showcase-project { grid-template-columns: minmax(0,1fr); gap: 19px }
+            .showcase-project img { order: -1; aspect-ratio: 2 }
+            .showcase-case .trip { margin-inline: -8px }
+            .showcase-case .detail-head .meta { line-height: 1.6 }
             .trip-controls, .trip-caption { padding-inline: 14px }
             .trip li { font-size: 14px; gap: 7px }
             .trip select { font-size: 16px }
@@ -878,10 +878,10 @@
             html { scroll-behavior: auto }
             .project { transition: none }
         }
-        .ansan-project { position: relative }
-        .ansan-project .more::after { content: ""; position: absolute; inset: 0; border-radius: 14px }
-        .ansan-project .more:focus-visible::after { outline: 2px solid var(--blue) }
-        .ansan-go, .ansan-download {
+        .showcase-project { position: relative }
+        .showcase-project .more::after { content: ""; position: absolute; inset: 0; border-radius: 14px }
+        .showcase-project .more:focus-visible::after { outline: 2px solid var(--blue) }
+        .showcase-go, .showcase-download {
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -895,18 +895,48 @@
             color: #fff;
             background: #00756e;
         }
-        .ansan-go:hover { background: #035c58 }
-        .ansan-project .ansan-go {
+        .showcase-go:hover { background: #035c58 }
+        .showcase-project .showcase-go {
             position: relative; z-index: 1; margin-right: 14px; font-size: 14px; min-height: 39px; padding: 8px 14px;
         }
-        .ansan-links, .ansan-shortcuts { display: flex; align-items: center; flex-wrap: wrap; gap: 10px }
-        .ansan-links { margin-top: 20px }
-        .ansan-download { background: #edf6f5; color: #00645c }
-        .ansan-download:hover { background: #d7eeeb }
-        .ansan-links a:focus-visible, .ansan-go:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px }
+        .showcase-links, .showcase-shortcuts { display: flex; align-items: center; flex-wrap: wrap; gap: 10px }
+        .showcase-links { margin-top: 20px }
+        .showcase-download { background: #edf6f5; color: #00645c }
+        .showcase-download:hover { background: #d7eeeb }
+        .showcase-links a:focus-visible, .showcase-go:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px }
         @media(max-width: 440px) {
-            .ansan-project .ansan-go { margin-right: 0; padding: 9px 12px }
-            .ansan-links a { flex: 1 1 auto }
+            .showcase-project .showcase-go { margin-right: 0; padding: 9px 12px }
+            .showcase-links a { flex: 1 1 auto }
+        }
+        .eben-project img { background: #e5f8f5 }
+        .eben-case h2 span { white-space: nowrap }
+        .eben-case .detail .eben-note { margin-top: 13px; font-size: 14px; line-height: 1.6 }
+        .eben-feature {
+            position: relative; isolation: isolate; overflow: hidden;
+            background: #e5f8f5; margin-top: 25px; border-radius: 16px;
+        }
+        .eben-feature > div { padding: clamp(25px, 3.5vw, 43px) 5.5% }
+        .eben-feature span { font: 700 14px/1.4 Arial, sans-serif; color: #006b67; letter-spacing: .03em }
+        .eben-case .detail .eben-feature h4 {
+            color: #142e41; letter-spacing: -.055em; font-weight: 800;
+            font-size: clamp(26px, 3vw, 38px); line-height: 1.22; margin: 10px 0 23px
+        }
+        .eben-feature a {
+            display: inline-block; padding: 13px 19px; background: #142e41; border-radius: 24px;
+            font-size: 15px; font-weight: 700; color: white
+        }
+        .eben-feature a:hover { background: #005e61 }
+        .eben-feature img {
+            width: 58%; height: 100%; position: absolute; inset: 0 0 0 auto; object-fit: cover;
+            z-index: -1; mask-image: linear-gradient(to right, transparent, black 20%)
+        }
+        @media(max-width: 680px) {
+            .eben-case .detail-head { display: block }
+            .eben-case .badge { display: inline-flex; margin-top: 11px }
+            .eben-feature img { display: block; position: relative; width: 100%; height: auto; margin-top: -36px; mask-image: linear-gradient(transparent, black 25%) }
+            .eben-feature > div { padding: 25px 20px 10px }
+            .eben-case .detail .eben-feature h4 { margin-bottom: 15px }
+            .eben-case h2 { font-size: clamp(29px, 8.4vw, 40px) }
         }
     </style>
 </head>
@@ -963,14 +993,27 @@
                 <div class="label">PROJECTS</div>
                 <h2>프로젝트</h2>
                 <div class="projects">
-                    <article class="project ansan-project">
+                    <article class="project showcase-project eben-project">
+                        <div>
+                            <div class="meta">2026.12 · UI REDESIGN</div>
+                            <h3>에벤커머스코리아 고객 상담</h3>
+                            <div class="role">UI/UX · HTML · CSS · JavaScript</div>
+                            <p>제품 증상을 고르고 자료를 첨부한 뒤 접수번호를 확인하는 과정을 휴대폰에서도 쉽게 따라갈 수 있도록 다시 디자인했습니다.</p>
+                            <div class="showcase-shortcuts">
+                                <a class="showcase-go" href="eben/index.html" target="_blank" rel="noopener noreferrer" aria-label="에벤커머스코리아 상담 시안 열기 (새 탭)">시안 열기</a>
+                                <a class="more" href="#eben-detail" aria-label="에벤커머스코리아 자세히 보기">자세히 보기</a>
+                            </div>
+                        </div>
+                        <img src="eben/coast.svg" alt="" width="336" height="210">
+                    </article>
+                    <article class="project showcase-project">
                         <div>
                             <div class="meta">2026.12 · TRAVEL WEB APP</div>
                             <h3>안산한바퀴</h3>
                             <div class="role">HTML · CSS · JavaScript · Leaflet</div>
                             <p>안산 명소 16곳을 지도에서 둘러보고, 추천 코스 6개를 바탕으로 나만의 여행 일정을 만드는 웹 앱입니다.</p>
-                            <div class="ansan-shortcuts">
-                                <a class="ansan-go" href="ansan/index.html" target="_blank" rel="noopener noreferrer" aria-label="안산한바퀴 사이트 열기 (새 탭)">사이트 열기</a>
+                            <div class="showcase-shortcuts">
+                                <a class="showcase-go" href="ansan/index.html" target="_blank" rel="noopener noreferrer" aria-label="안산한바퀴 사이트 열기 (새 탭)">사이트 열기</a>
                                 <a class="more" href="#ansan-detail" aria-label="안산한바퀴 자세히 보기">자세히 보기</a>
                             </div>
                         </div>
@@ -1186,7 +1229,50 @@
                     <p>구현 내용과 최신 코드는 GitHub에서, 프로젝트 발표 자료는 Canva에서 확인할 수 있습니다.</p><a class="back" href="https://github.com/ssuming1024/StudentTycoon" target="_blank" rel="noreferrer">GitHub 열기 ↗</a><br><a class="back" href="https://canva.link/b9wf3f1ln93cl8v"
                         target="_blank" rel="noreferrer">Canva 발표 자료 보기 ↗</a></article>
             </section>
-            <section class="ansan-case" data-project-page="ansan" hidden>
+            <section class="showcase-case eben-case" data-project-page="eben" hidden>
+                <div class="label">PROJECT DETAIL / 04</div>
+                <h2>에벤커머스코리아 <span>고객 상담</span></h2>
+                <article class="detail">
+                    <div class="detail-head">
+                        <div>
+                            <div class="meta">2026.12 · UI REDESIGN</div>
+                            <h3>고장 증상을 말로 설명하기 어려울 때</h3>
+                        </div>
+                        <span class="badge">개인 리디자인</span>
+                    </div>
+                    <p>믹서에서 소음과 진동이 함께 생기면 어떻게 설명해야 할까요? 에벤커머스코리아의 고객 상담 화면을 바탕으로, 사용자가 겪은 증상을 여러 개 고르고 사진이나 영상으로 보충할 수 있는 시안을 만들었습니다.</p>
+                    <div class="showcase-links">
+                        <a class="showcase-go" href="eben/index.html" target="_blank" rel="noopener noreferrer" aria-label="에벤커머스코리아 상담 시안 열기 (새 탭)">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 14v-3a8 8 0 0 1 16 0v4m-16-4H3v6h4v-6zm16 0h1v6h-4v-6zm0 6c0 3-3 4-7 4h-2"/></svg>
+                            상담 시안 열기
+                        </a>
+                        <a class="showcase-download" href="eben/index.html" download="EBEN-CS.html">HTML 다운로드</a>
+                    </div>
+                    <p class="eben-note">체험용 시안입니다. 입력한 내용과 첨부 파일은 외부로 전송되지 않으며 실제 상담은 접수되지 않습니다.</p>
+                    <div class="eben-feature">
+                        <div>
+                            <span>B7B-HX10T</span>
+                            <h4>무엇을<br>도와드릴까요?</h4>
+                            <a href="eben/index.html#write" target="_blank" rel="noopener noreferrer" aria-label="상담 작성 체험하기 (새 탭)">상담 작성 체험하기</a>
+                        </div>
+                        <img src="eben/coast.svg" alt="바다와 풍력발전기를 배경으로 한 민트색 믹서 일러스트" width="900" height="560">
+                    </div>
+                    <div class="detail-grid">
+                        <div>
+                            <h4>선택한 증상에 맞춰 바뀌는 양식</h4>
+                            <p>자주 겪는 증상은 체크박스로 배치했습니다. ‘기타’를 선택할 때만 설명란이 열리고, 첨부할 자료의 형식과 크기는 파일을 고른 직후 확인할 수 있습니다.</p>
+                        </div>
+                        <div>
+                            <h4>작은 화면에서도 읽기 편하게</h4>
+                            <p>제목에는 G마켓 산스, 설명과 입력란에는 프리텐다드를 썼습니다. 휴대폰에서는 증상 선택지를 한 줄에 하나씩 배치해 글자 주변까지 누를 수 있게 했습니다.</p>
+                        </div>
+                    </div>
+                    <div class="stack" aria-label="사용 기술">
+                        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">SVG</span>
+                    </div>
+                </article>
+            </section>
+            <section class="showcase-case" data-project-page="ansan" hidden>
                 <div class="label">PROJECT DETAIL / 03</div>
                 <h2>안산한바퀴</h2>
                 <article class="detail">
@@ -1198,12 +1284,12 @@
                         <span class="badge">반응형 웹 앱</span>
                     </div>
                     <p>대부도에서 노을을 보기 전, 어디에 들르면 좋을까요? 안산 여행지 16곳을 테마별로 찾고 마음에 드는 장소를 골라 하루 일정을 짤 수 있는 웹 앱을 만들었습니다.</p>
-                    <div class="ansan-links">
-                        <a class="ansan-go" href="ansan/index.html" target="_blank" rel="noopener noreferrer" aria-label="안산한바퀴 열기 (새 탭)">
+                    <div class="showcase-links">
+                        <a class="showcase-go" href="ansan/index.html" target="_blank" rel="noopener noreferrer" aria-label="안산한바퀴 열기 (새 탭)">
                             <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3zm7-3v15m6-12v15"/></svg>
                             안산한바퀴 열기
                         </a>
-                        <a class="ansan-download" href="ansan/index.html" download="Ansan-fixed.html">HTML 다운로드</a>
+                        <a class="showcase-download" href="ansan/index.html" download="Ansan-fixed.html">HTML 다운로드</a>
                     </div>
                     <div class="trip" role="group" aria-label="추천 코스 체험">
                         <div class="trip-visual">
@@ -1254,7 +1340,8 @@
         const projectPages = {
             "#learning-detail": "learning",
             "#student-detail": "student",
-            "#ansan-detail": "ansan"
+            "#ansan-detail": "ansan",
+            "#eben-detail": "eben"
         };
         const projectScreen = document.getElementById('project-screen');
         const portfolio = document.getElementById('home');

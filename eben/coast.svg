@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560">
+  <defs>
+    <linearGradient id="eben-sky" x2="0" y2="1">
+      <stop stop-color="#97e2e6"/><stop offset=".56" stop-color="#cdf3ed"/><stop offset="1" stop-color="#fff7da"/>
+    </linearGradient>
+    <radialGradient id="eben-halo">
+      <stop offset=".38" stop-color="#fffadd"/><stop offset="1" stop-color="#fff8d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="eben-sun" x2="0" y2="1">
+      <stop stop-color="#ffdb69"/><stop offset="1" stop-color="#ffb958"/>
+    </linearGradient>
+    <linearGradient id="eben-sea" x2="0" y2="1">
+      <stop stop-color="#76ddd4"/><stop offset=".5" stop-color="#35c4c3"/><stop offset="1" stop-color="#078d9b"/>
+    </linearGradient>
+    <linearGradient id="eben-oak" x2="0" y2="1">
+      <stop stop-color="#fff5d8"/><stop offset=".6" stop-color="#ffdfae"/><stop offset="1" stop-color="#f7be83"/>
+    </linearGradient>
+    <linearGradient id="eben-mint" x2=".16" y2="1">
+      <stop stop-color="#a3f0db"/><stop offset=".3" stop-color="#62dbbe"/><stop offset=".76" stop-color="#27bea5"/><stop offset="1" stop-color="#059081"/>
+    </linearGradient>
+    <linearGradient id="eben-shaft">
+      <stop stop-color="#117979"/><stop offset=".28" stop-color="#159b8c"/><stop offset=".64" stop-color="#4acead"/><stop offset="1" stop-color="#179785"/>
+    </linearGradient>
+    <linearGradient id="eben-chrome">
+      <stop stop-color="#7095a7"/><stop offset=".13" stop-color="#c6e2e5"/><stop offset=".26" stop-color="#fffdf2"/>
+      <stop offset=".44" stop-color="#ddefef"/><stop offset=".6" stop-color="#adcbd4"/><stop offset=".8" stop-color="#6a93a3"/>
+      <stop offset=".94" stop-color="#b2d2d7"/><stop offset="1" stop-color="#ebfafa"/>
+    </linearGradient>
+    <linearGradient id="eben-bowl">
+      <stop stop-color="#6c95a3"/><stop offset=".08" stop-color="#bddee1"/><stop offset=".18" stop-color="#eff9f5"/>
+      <stop offset=".28" stop-color="#fffcf4"/><stop offset=".45" stop-color="#dfefed"/><stop offset=".61" stop-color="#a5c5ce"/>
+      <stop offset=".81" stop-color="#628695"/><stop offset=".95" stop-color="#91b5bd"/><stop offset="1" stop-color="#d1e5df"/>
+    </linearGradient>
+    <linearGradient id="eben-rim" x2="0" y2="1">
+      <stop stop-color="#fffdf1"/><stop offset=".34" stop-color="#e6f5f1"/><stop offset=".56" stop-color="#95b3bf"/><stop offset="1" stop-color="#648693"/>
+    </linearGradient>
+    <linearGradient id="eben-dial" x1=".12" y1=".06" x2=".85" y2="1">
+      <stop stop-color="#fffef6"/><stop offset=".53" stop-color="#deebea"/><stop offset="1" stop-color="#91b1bd"/>
+    </linearGradient>
+    <linearGradient id="eben-fade">
+      <stop stop-color="#e5f8f5"/><stop offset=".24" stop-color="#e5f8f5" stop-opacity=".96"/>
+      <stop offset=".58" stop-color="#e5f8f5" stop-opacity=".69"/><stop offset="1" stop-color="#e5f8f5" stop-opacity="0"/>
+    </linearGradient>
+    <path id="eben-wing" d="M-.7 0C-1-9-4-8 .6-37Q2-30 1.2-6L.8 0Z" fill="#fffef5"/>
+    <g id="eben-spin">
+      <use href="#eben-wing"/><use href="#eben-wing" transform="rotate(120)"/><use href="#eben-wing" transform="rotate(240)"/>
+      <circle cy=".6" r="2.8" fill="#70afb3"/><circle cx="-.4" r="2.2" fill="white"/>
+    </g>
+    <g id="eben-post">
+      <path d="M-1 0L-2.8 73H3L1.3 0Z" fill="#fffefa"/>
+      <path d="M.4 0L.7 73H3L1.3 0Z" fill="#93bfc2"/>
+      <path d="M-2.5 64H2.8V67H-2.5Z" fill="#ed8261"/>
+      <rect x="-1" y="-1.8" width="6" height="3.4" rx="1.2" fill="#83b6bc"/>
+    </g>
+    <path id="eben-gull" d="M0 4Q8 0 15 6Q21-1 33 0Q22 2 16 11Q10 5 0 4Z"/>
+    <path id="eben-shine" d="M0-19C2-6 4-4 15 0C4 3 3 6 0 19C-3 7-4 4-15 0C-3-4-3-7 0-19Z"/>
+    <g id="eben-leaf">
+      <path fill="#087975" d="M0 0Q-27-4-30-28T-44-59Q-17-57-6-39T0 0Z"/>
+      <path fill="#28a68a" d="M0 0Q-20-43-44-59Q-15-56-6-39T0 0Z"/>
+      <path fill="none" stroke="#98d9a7" stroke-width="1.6" d="M3 7Q-9-28-32-47"/>
+    </g>
+  </defs>
+  <path fill="url(#eben-sky)" d="M0 0H900V342H0Z"/>
+  <circle fill="url(#eben-halo)" cx="300" cy="160" r="160"/>
+  <circle fill="url(#eben-sun)" cx="300" cy="160" r="47"/>
+  <g fill="#fffefa">
+    <path opacity=".86" d="M0 120L96 107Q105 87 134 95Q146 66 179 70Q209 70 222 99Q240 92 256 107Q276 106 281 119Z"/>
+    <path opacity=".76" d="M142 177L197 171Q208 148 236 159Q244 142 267 146Q287 149 294 166Q318 164 324 175Z"/>
+    <path opacity=".79" d="M228 189Q282 181 335 188L363 190Z"/>
+    <path opacity=".77" d="M520 94Q533 84 556 85Q568 66 588 72Q605 47 641 57Q671 61 676 86L739 94Z"/>
+    <path opacity=".65" d="M672 203L759 193Q764 176 789 176Q798 155 831 158Q858 155 867 172Q884 161 900 166V205Z"/>
+    <path opacity=".89" d="M701 232L782 227Q788 216 806 219Q819 197 839 207Q863 189 900 199V234Z"/>
+    <path opacity=".62" d="M120 232L155 227Q172 202 190 215Q201 193 230 206Q240 212 247 222L301 231ZM342 218L367 213L456 217ZM415 66L481 63L528 66Z"/>
+  </g>
+  <g fill="#297081">
+    <use href="#eben-gull" transform="translate(313 91) rotate(-13) scale(.78)"/>
+    <use href="#eben-gull" transform="translate(344 102) rotate(6) scale(.55)"/>
+    <use href="#eben-gull" transform="translate(762 239) rotate(12) scale(.53)"/>
+    <use href="#eben-gull" transform="translate(786 226) rotate(-11) scale(.76)"/>
+  </g>
+  <path fill="#92d4cc" d="M0 233Q41 216 74 243L107 232Q139 229 157 250L207 260L241 252L283 271L335 263L404 295L494 279L547 316L703 294L742 272Q760 264 782 269L822 254Q844 252 860 242L900 236V343H0Z"/>
+  <path fill="#53afa9" d="M0 245L45 241L73 256L97 250L126 264Q144 279 159 274L185 279L214 298L233 293L255 302L302 311L329 304L369 289L406 296L446 325L470 340H0ZM643 335L688 328L730 297L767 301L821 275L858 279L900 259V340Z"/>
+  <path fill="#227d82" d="M0 277L87 259L124 281L159 291L189 291L221 312L259 309L274 321L313 331L373 336L362 344H0ZM696 337L746 316L796 309L826 291L846 299L880 292L900 282V341Z"/>
+  <path fill="url(#eben-sea)" d="M0 336H900V440H0Z"/>
+  <path fill="#ecf7d8" d="M0 335H900V338H0Z"/>
+  <path fill="#1c7378" d="M0 314L125 301L166 306L195 315L235 320L290 330L387 331L435 338L251 341L135 334L0 335Z"/>
+  <path fill="#fbd498" d="M227 327L319 328L436 333L417 336L336 331L256 331Z"/>
+  <path fill="#10616e" d="M0 312L92 293Q112 287 132 303Q159 291 182 315L211 323L230 330L282 337L193 342L0 339ZM699 337L737 328L793 324L821 309L854 317L900 306V344L821 341Z"/>
+  <g transform="translate(244 278) scale(.69)"><use href="#eben-post"/><use href="#eben-spin" transform="rotate(-17)"/></g>
+  <g transform="translate(298 260) scale(.94)"><use href="#eben-post"/><use href="#eben-spin" transform="rotate(18)"/></g>
+  <g transform="translate(365 240) scale(1.24)"><use href="#eben-post"/><use href="#eben-spin" transform="rotate(-13)"/></g>
+  <g fill="#fff4bc">
+    <path d="M223 344L295 342L368 344L321 346H260ZM258 351L347 349L328 353H290ZM244 360L320 356L355 359L303 362ZM276 367L344 364L317 369ZM235 378L281 374L325 377L269 379ZM299 388L362 385L341 390ZM245 395L314 393L302 398ZM264 407L337 402L311 409Z"/>
+  </g>
+  <g fill="none" stroke="#c3f6e7" stroke-linecap="round" stroke-width="2">
+    <path d="M39 346h163m-71 8h78m-33 6h50m128-11h41m-40 9h24m331-10h89m-48 7h111m-103 10h43M92 371h65m24 0h55m-98 12h67m47 3h30m-66 13h16m113-1h54m336-17h47m6-5h41m-54 24h70"/>
+  </g>
+  <path fill="#f2ffef" d="M0 415H900V433H0Z"/>
+  <path fill="url(#eben-oak)" d="M0 420H900V560H0Z"/>
+  <path fill="#ffd39e" d="M0 431H504L339 434H0ZM0 452L389 444L0 458ZM0 494L414 465L0 501ZM900 450L738 439L900 447ZM900 490L740 458L900 482ZM368 560L508 484L398 560Z"/>
+  <path fill="#fff4cd" d="M147 463L373 451L251 461ZM313 507L452 475L389 494ZM684 504L826 560H794ZM837 464L900 475L900 480Z"/>
+  <ellipse cx="603" cy="469" rx="247" ry="23" fill="#e3a268" opacity=".43"/>
+  <ellipse cx="601" cy="469" rx="177" ry="12" fill="#946b58" opacity=".32"/>
+  <!-- A small potted plant behind the appliance -->
+  <g>
+    <ellipse cx="826" cy="448" rx="62" ry="9" fill="#c27f55" opacity=".33"/>
+    <path d="M819 413Q826 344 774 322M815 410Q813 374 862 333M814 399Q793 349 818 305" fill="none" stroke="#12615c" stroke-width="5"/>
+    <use href="#eben-leaf" transform="translate(810 372) rotate(-24) scale(.91)"/>
+    <use href="#eben-leaf" transform="translate(818 366) rotate(40) scale(1.08)"/>
+    <use href="#eben-leaf" transform="translate(810 349) rotate(4) scale(.89)"/>
+    <use href="#eben-leaf" transform="translate(820 379) rotate(89) scale(1.11)"/>
+    <use href="#eben-leaf" transform="translate(819 390) rotate(-36) scale(.96)"/>
+    <use href="#eben-leaf" transform="translate(813 398) rotate(115) scale(.87)"/>
+    <path fill="#f29d54" stroke="#704d40" stroke-width="2.5" d="M777 387H855L846 441Q844 449 834 449H797Q787 449 786 440Z"/>
+    <path fill="#ffcf7a" d="M779 388H836L830 439Q829 446 817 447H796Q789 447 788 441Z"/>
+    <path fill="#fff6db" stroke="#735044" stroke-width="2.5" d="M774 381H856Q860 381 860 385V393Q860 397 856 397H774Q770 397 770 393V385Q770 381 774 381Z"/>
+    <path fill="#ab603c" opacity=".32" d="M782 399H852L851 406H783Z"/>
+    <path d="M797 410L799 427" stroke="#fff0aa" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Pedestal and raised rear column -->
+  <g stroke="#134955" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect fill="#143e4d" x="429" y="450" width="59" height="21" rx="7"/>
+    <rect fill="#143e4d" x="664" y="450" width="59" height="21" rx="7"/>
+    <path fill="url(#eben-shaft)" d="M588 210Q640 233 636 269L617 390Q614 409 592 423H745L717 218Z"/>
+    <path fill="#096d70" stroke="none" d="M605 219L715 213L719 244L673 252Q651 255 649 278L631 401Q630 410 622 420H596Q614 409 619 392L638 269Q643 242 605 219Z"/>
+    <path fill="#82e9cb" stroke="none" d="M681 267Q677 261 671 269L657 388Q657 398 668 399L684 401Q674 392 675 378Z"/>
+    <path fill="#0c716e" stroke="none" d="M712 248L734 410L714 405L703 256Z"/>
+    <path fill="url(#eben-mint)" d="M443 409H594Q609 409 622 402L637 395Q649 388 677 391L721 397Q741 400 746 414L756 445Q760 462 741 462H414Q397 462 401 446L409 429Q418 409 443 409Z"/>
+    <path fill="#a6f3d9" stroke="none" d="M414 430Q421 412 445 412H602L648 403L707 406Q719 406 724 418Q597 437 414 430Z"/>
+    <path fill="#0a877d" stroke="none" d="M405 451Q407 457 417 457H741Q756 457 752 446L747 433Q744 447 728 447Z"/>
+    <path fill="none" stroke="#e1fff0" stroke-width="3.5" d="M413 438Q416 434 427 434H536"/>
+    <path fill="#355e66" d="M441 408Q441 397 459 397H572Q589 397 589 408V414Q589 421 570 421H460Q441 421 441 414Z"/>
+    <path fill="url(#eben-chrome)" stroke-width="3" d="M448 399H582V410Q582 416 573 416H458Q448 416 448 410Z"/>
+    <path fill="#0e7473" d="M703 269Q693 269 693 280V337Q693 345 701 345H713L705 269Z" stroke-width="2"/>
+    <rect x="694" y="283" width="21" height="38" rx="8" fill="#134955" stroke-width="2"/>
+    <path d="M705 298L740 290" stroke-width="10"/>
+    <path d="M705 296L740 288" stroke="#d1e6e1" stroke-width="4"/>
+    <rect x="729" y="278" width="27" height="21" rx="8" fill="#275d67" stroke-width="3"/>
+    <path stroke="#71a0a0" d="M736 284H748" stroke-width="3"/>
+  </g>
+  <!-- Stainless steel whisk and its retaining collar -->
+  <g stroke="#224f5e" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#eben-chrome)" stroke-width="4" d="M468 210H517V238Q514 249 502 249H483Q469 247 468 238Z"/>
+    <path fill="#396876" d="M484 248H504V268H484Z" stroke-width="3"/>
+    <g fill="none" stroke-width="4">
+      <path d="M487 267C462 280 437 305 450 326C466 352 523 355 539 326C551 301 525 282 501 267"/>
+      <path d="M488 268Q447 331 494 346Q540 331 500 268M494 267V347"/>
+      <path d="M490 268Q514 294 527 329M499 268Q471 293 460 331" stroke-width="3"/>
+    </g>
+    <rect x="480" y="258" width="28" height="13" rx="4" fill="url(#eben-rim)" stroke-width="3"/>
+  </g>
+  <!-- Main housing with a brushed steel strip and mechanical dial -->
+  <g stroke="#134955" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#258f88" stroke-width="4" d="M423 199H571L556 220Q552 229 540 229H446Q433 229 429 220Z"/>
+    <path fill="url(#eben-mint)" stroke-width="4.5" d="M417 208Q397 203 397 179V162Q397 115 456 108Q517 101 615 108Q699 115 723 146Q737 164 737 194L732 214Q730 232 713 235L650 245Q635 247 625 238L607 223Q598 216 580 216H441Q425 216 417 208Z"/>
+    <path fill="#007e77" stroke="none" d="M406 196Q414 207 442 207H583Q610 207 626 220L638 230L728 213Q726 230 711 232L650 242Q638 244 626 235L612 222Q600 212 581 213H440Q417 212 406 196Z"/>
+    <path fill="#cbfbe6" stroke="none" d="M406 155Q413 118 457 113Q557 103 640 116Q691 123 710 140Q659 121 560 122Q431 119 406 155Z"/>
+    <path fill="none" stroke="#f6fff1" stroke-width="6" d="M417 145Q431 125 468 124L537 121"/>
+    <path fill="#0a827b" stroke="none" d="M663 124Q709 139 711 170L710 220L729 214L734 194Q734 162 718 146Q701 129 663 124Z"/>
+    <path fill="url(#eben-chrome)" stroke-width="3" d="M397 162Q527 151 648 161L734 173L737 194L649 183Q529 173 397 184Z"/>
+    <path fill="none" stroke="#f8fff6" stroke-width="3" d="M410 167L477 163M578 163L615 165"/>
+    <path fill="#2d6269" stroke-width="3.5" d="M393 157H408Q415 157 415 164V185Q415 192 408 192H392Q387 192 387 186V165Q387 157 393 157Z"/>
+    <rect x="388" y="159" width="14" height="29" rx="5" fill="url(#eben-dial)" stroke-width="2.6"/>
+    <rect x="450" y="161" width="112" height="16" rx="8" fill="#e5f1eb" stroke-width="2.2"/>
+    <path fill="none" stroke-width="5" d="M459 169H553"/>
+    <path fill="none" stroke-width="2.5" d="M461 154V150M474 153V149M487 153V149M500 153V147M513 153V149M526 153V149M539 153V149M552 153V147"/>
+    <path stroke-width="8" d="M507 169L487 183"/>
+    <path stroke="#bddcd6" stroke-width="3" d="M507 168L487 181"/>
+    <rect x="463" y="176" width="34" height="15" rx="7" fill="#22525d" stroke-width="3"/>
+    <path stroke="#699499" stroke-width="2.5" d="M470 181H486"/>
+    <circle cx="665" cy="178" r="38" fill="#137b78" stroke="none" opacity=".6"/>
+    <circle cx="660" cy="172" r="37" fill="#1d5762" stroke-width="3"/>
+    <circle cx="660" cy="172" r="30" fill="url(#eben-dial)" stroke-width="2.7"/>
+    <circle cx="660" cy="172" r="23" fill="url(#eben-rim)" stroke="#6d9399" stroke-width="1.5"/>
+    <path stroke="#fffefa" stroke-width="3" fill="none" d="M643 175Q640 160 654 156"/>
+    <path stroke-width="5" d="M665 166L673 156"/>
+    <circle cx="604" cy="191" r="6.5" stroke-width="2.5" fill="#ffcc5a"/>
+    <path fill="none" stroke-width="2.4" d="M703 200L717 202M702 207L716 209M701 214L715 216"/>
+  </g>
+  <!-- Rolled rim, side handle, bowl and polished reflection bands -->
+  <g stroke="#164756" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="url(#eben-rim)" stroke-width="3.5" fill-rule="evenodd" d="M423 314L391 311Q363 309 369 338L376 364Q380 379 397 385L439 394L432 373L400 369Q392 368 390 358L385 335Q383 328 391 328L426 332Z"/>
+    <path fill="none" stroke="#f6ffff" stroke-width="3.4" d="M375 341L373 329Q372 315 388 316L406 318"/>
+    <path fill="url(#eben-bowl)" stroke-width="4" d="M402 300Q405 371 445 389L458 400Q463 407 479 407H553Q570 407 576 397L595 381Q622 358 628 300Z"/>
+    <path fill="#53788c" stroke="none" opacity=".34" d="M405 308H624L620 324Q550 333 406 317ZM419 354Q455 385 508 385Q584 385 612 355Q602 376 580 388L570 399Q567 405 550 405H482Q466 405 459 397L448 388Q430 379 419 354Z"/>
+    <path fill="#fffef3" stroke="none" opacity=".8" d="M431 318L445 319Q448 363 470 379Q441 365 431 318ZM449 319H455Q457 352 469 365Q453 354 449 319Z"/>
+    <path fill="none" stroke="#f5f9eb" stroke-width="3" d="M455 386Q483 398 522 395"/>
+    <path fill="none" stroke="#5b8a96" stroke-width="2.5" d="M540 337H554M545 348H554M540 359H554M545 370H554"/>
+    <rect x="393" y="295" width="243" height="16" rx="8" fill="url(#eben-rim)" stroke-width="3.5"/>
+    <path fill="none" stroke="#fffdf5" stroke-width="3" d="M401 300H520"/>
+  </g>
+  <!-- Customer support mark -->
+  <g>
+    <path fill="#318d8a" opacity=".22" d="M710 126Q710 84 773 84Q836 84 836 128Q836 170 774 170L744 186L749 165Q710 157 710 126Z"/>
+    <path fill="#fffef8" stroke="#14606a" stroke-width="3.5" stroke-linejoin="round" d="M703 119C703 90 729 75 766 75C805 75 830 92 830 118C830 146 804 161 767 161L737 179L741 157C719 151 703 138 703 119Z"/>
+    <g fill="#008e85"><circle cx="741" cy="118" r="7"/><circle cx="766" cy="118" r="7"/><circle cx="791" cy="118" r="7"/></g>
+    <path fill="none" stroke="#128a82" stroke-linecap="round" stroke-width="4" d="M821 69L830 57M837 85L853 79"/>
+    <use href="#eben-shine" fill="#ffb42f" transform="translate(378 136) scale(1.15)"/>
+    <use href="#eben-shine" fill="#ffcd46" transform="translate(401 105) scale(.58)"/>
+    <use href="#eben-shine" fill="#fff9dc" transform="translate(764 202) scale(.73)"/>
+    <use href="#eben-shine" fill="#fffef6" transform="translate(418 343) scale(.83)"/>
+    <use href="#eben-shine" fill="#fffefc" transform="translate(433 329) scale(.41)"/>
+  </g>
+  <path fill="url(#eben-fade)" d="M0 0H345V560H0Z"/>
+</svg>
