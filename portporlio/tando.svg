@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420">
+  <defs>
+    <linearGradient id="tando-sky" x2="0" y2="1">
+      <stop stop-color="#76c9da"/><stop offset=".36" stop-color="#fff0d1"/>
+      <stop offset=".78" stop-color="#ffae79"/><stop offset="1" stop-color="#ff8761"/>
+    </linearGradient>
+    <linearGradient id="tando-sea" x2=".1" y2="1">
+      <stop stop-color="#99d9c7"/><stop offset=".32" stop-color="#47c3bc"/>
+      <stop offset="1" stop-color="#01818b"/>
+    </linearGradient>
+    <linearGradient id="tando-reflection" x2="0" y2="1">
+      <stop stop-color="#ffd580"/><stop offset="1" stop-color="#ffa54e" stop-opacity=".05"/>
+    </linearGradient>
+    <radialGradient id="tando-glow">
+      <stop offset=".36" stop-color="#fff9c1"/><stop offset="1" stop-color="#fff0a7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tando-disc" x2="0" y2="1">
+      <stop stop-color="#ffffe2"/><stop offset="1" stop-color="#ffdc86"/>
+    </linearGradient>
+    <g id="tando-vane">
+      <path fill="#fffdf1" d="M-2 1Q-3-13-6-24C-8-32-4-71 1-98Q3-96 4-69L4-35 2 0Z"/>
+      <path fill="#9ecacb" d="M0-2Q-3-21-3-30L1-98Q-4-71-6-33Q-6-26-2 0Z"/>
+    </g>
+    <g id="tando-wind">
+      <path d="M-3 0L-6 167H6L3 0Z" fill="#fff8da"/>
+      <path d="M0 0L1 167H6L3 0Z" fill="#7bb3ba"/>
+      <path d="M-6 149H6V155H-6Z" fill="#e76d50"/>
+      <path d="M-7 159H7L9 168H-8Z" fill="#466c79"/>
+      <rect x="-4" y="-5" width="16" height="8" rx="2" fill="#74a4ac"/>
+      <path d="M0-5H10Q12-5 12-3H0Z" fill="#fff9dc"/>
+    </g>
+    <g id="tando-rotor">
+      <use href="#tando-vane"/><use href="#tando-vane" transform="rotate(120)"/><use href="#tando-vane" transform="rotate(240)"/>
+      <circle r="6" fill="#629ba8"/><circle cx="-1" cy="-1" r="5.3" fill="#fffdf1"/>
+    </g>
+    <path id="tando-bird" d="M0 1Q8-1 13 6Q18-1 28 0Q18 2 13 10Q9 4 0 1Z"/>
+    <path id="tando-grass" d="M0 0Q-11-38-35-46Q-21-44-8-31Q-16-55-12-74Q-6-47-2-41Q1-77 15-91Q7-69 6-43Q17-66 35-68Q15-54 11-27Q22-41 37-40Q21-34 12-3Z"/>
+    <path id="tando-pine" d="M-2 0L-1-13Q-8-10-12-15Q-16-15-14-19Q-13-22-8-22Q-10-26-4-26Q-3-31 3-30Q7-30 7-24Q14-25 13-19Q18-16 14-14Q12-11 7-13Q5-11 2-13L2 0Z"/>
+  </defs>
+  <path fill="url(#tando-sky)" d="M0 0H840V253H0Z"/>
+  <circle cx="325" cy="191" r="177" fill="url(#tando-glow)"/>
+  <circle cx="325" cy="191" r="66" fill="url(#tando-disc)"/>
+  <g fill="#fff8e4">
+    <path d="M0 60Q21 61 31 53Q40 46 56 50Q76 28 104 52Q116 48 132 61Q157 61 166 67H0ZM114 75H234Q199 69 187 71Q159 66 114 75Z" opacity=".82"/>
+    <path d="M625 79Q634 75 652 75Q661 61 676 66Q691 50 711 56Q736 19 782 50Q801 45 813 62Q826 59 840 56V79ZM572 89Q596 80 626 85L710 89Z" opacity=".88"/>
+    <path d="M0 149Q24 132 51 139Q74 114 102 135Q126 130 136 142L215 152H0ZM94 161H289L183 157ZM653 144L695 139Q718 120 737 132Q748 129 760 138L840 138V145Z" opacity=".69"/>
+    <path d="M357 183L412 179L498 182ZM221 197L290 195L359 197ZM679 177L811 174L840 177Z" opacity=".75"/>
+  </g>
+  <g fill="#305769">
+    <use href="#tando-bird" transform="translate(206 102) rotate(-13) scale(.96)"/>
+    <use href="#tando-bird" transform="translate(238 112) rotate(6) scale(.65)"/>
+    <use href="#tando-bird" transform="translate(250 85) rotate(-7) scale(.54)"/>
+    <use href="#tando-bird" transform="translate(687 114) rotate(15) scale(.64)"/>
+    <use href="#tando-bird" transform="translate(711 103) rotate(-10) scale(.48)"/>
+  </g>
+  <path fill="#c18c84" d="M0 204Q18 193 50 196L92 183Q117 179 144 193L202 213Q239 205 264 221L300 232L330 242L396 240Q421 227 450 229L509 214Q536 210 546 216L589 203Q608 193 640 201L685 183Q705 178 727 193L790 168L840 177V253H0Z"/>
+  <path fill="#738f99" d="M0 225L105 198L166 224L226 216L288 239L315 246L425 242Q468 224 490 231L535 230L593 213L629 221L684 206L716 209L760 189L791 186L840 163V250H0Z"/>
+  <path fill="#497d87" d="M0 219L68 213L137 239L204 232L288 248H0ZM468 247L549 242L596 232L625 236L703 220L747 221L808 198L840 194V249Z"/>
+  <path fill="url(#tando-sea)" d="M0 247H840V420H0Z"/>
+  <path fill="#ffdd96" d="M0 247H840V249H0Z"/>
+  <path fill="url(#tando-reflection)" d="M274 247H373L398 258L364 261L393 265L366 269L400 275L356 279L403 285L367 291L418 298L369 302L399 313L369 317L431 322L359 328L411 336L364 344L428 356L371 359L404 377L373 380L445 392L357 399L413 420H217L274 400L199 392L291 372L215 368L268 351L237 342L284 337L221 328L281 320L225 312L272 303L233 296L275 292L251 282L282 279L239 272L278 267L253 263L287 257L235 253Z"/>
+  <g fill="#fff6ba">
+    <path d="M245 252H410L353 255H296ZM273 259L337 258L369 260L322 262ZM287 267L388 266L357 270ZM264 274L360 273L336 276ZM288 280L377 281L346 284H296ZM253 289L333 287L352 290ZM301 295L368 294L385 296L309 298ZM265 305L314 302L365 306ZM301 313L378 312L322 316ZM271 325L348 323L323 328ZM302 335L365 333L330 337ZM280 346L335 344L316 348ZM316 357L365 355L333 359ZM246 368L311 366L300 370ZM297 383L346 381L331 385ZM322 401L376 398L353 403Z"/>
+  </g>
+  <g stroke="#c2f5df" fill="none" stroke-width="2" stroke-linecap="round" opacity=".82">
+    <path d="M46 269h91m-17 5h58m32 4h32m167-19h41m171 4h132m-74 7h97m-398 18h58m40 4h61m-334 9h30m-105-6h45m-141 17h108m-77 6h28m306-6h41m-75 10h62m-276 8h46m-70 12h78m133-2h39m-222 13h35m147 11h45m-12 22h36m-255-6h66m-31 19h34"/>
+  </g>
+  <path fill="#1d6771" d="M0 218L45 215L67 219L86 229L112 228Q138 218 160 213L181 204L197 205L216 190L228 195L238 211L246 213L261 229L272 232L285 247L315 254L305 259L227 259L150 264L101 255L0 252Z"/>
+  <g fill="#1d6771">
+    <use href="#tando-pine" transform="translate(148 224) scale(.48)"/><use href="#tando-pine" transform="translate(165 219) scale(.61)"/>
+    <use href="#tando-pine" transform="translate(178 214) scale(.69)"/><use href="#tando-pine" transform="translate(193 208) scale(.51)"/>
+    <use href="#tando-pine" transform="translate(201 212) scale(.81)"/><use href="#tando-pine" transform="translate(226 203) scale(.46)"/>
+    <use href="#tando-pine" transform="translate(234 211) scale(.51)"/><use href="#tando-pine" transform="translate(246 224) scale(.5)"/>
+  </g>
+  <path fill="#fff7d3" d="M209 192L211 172H221L223 195Z"/><path fill="#dc6247" d="M210 182H222V187H210ZM207 171H225V175H207ZM209 163L216 157L223 163Z"/><path fill="#254859" d="M211 164H221V171H211Z"/><path fill="#ffcd75" d="M213 165H217V170H213Z"/>
+  <path fill="#17485a" d="M62 251L143 243L180 231L201 233L221 223L216 235L241 233L248 245L269 242L284 250L308 253L414 267L533 280L840 298V338L644 307L445 279L278 258L137 256Z"/>
+  <path fill="#f2b07f" d="M259 249L461 269L659 286L840 298V312L651 293L452 273Z"/>
+  <path fill="#fce5be" d="M273 251L593 282L840 300V304L573 282Z"/>
+  <path fill="#347583" opacity=".55" d="M449 281L452 284L447 288L454 292L447 298L442 296L446 290L439 285ZM560 301L568 306L557 310L566 316L551 321L571 326L553 330L570 336L552 336L556 331L541 327L554 321L540 316L558 311L549 305ZM382 270L390 274L379 278L384 282L377 283Z"/>
+  <g transform="translate(383 177) scale(.54)"><use href="#tando-wind"/><use href="#tando-rotor" transform="rotate(-9)"/></g>
+  <g transform="translate(456 154) scale(.705)"><use href="#tando-wind"/><use href="#tando-rotor" transform="rotate(23)"/></g>
+  <g transform="translate(566 108) scale(1.04)"><use href="#tando-wind"/><use href="#tando-rotor" transform="rotate(-17)"/></g>
+  <path fill="#125264" d="M840 270L770 277L726 285L698 284L652 299L609 308L653 312L519 351L411 374L538 366L659 357L840 347Z"/>
+  <path fill="#f1ae80" d="M840 297L699 300L729 306L629 319L538 350L458 365L528 361L672 333L840 320Z"/>
+  <path fill="#f9d8a2" d="M819 298L694 314L526 357L663 327L840 308Z"/>
+  <path fill="#096273" d="M0 305L22 307L41 320L72 323L97 339L123 342L141 359L180 365L211 381L270 393L344 420H0ZM399 420L500 387L536 378L586 349L637 349L697 325L723 327L768 306L840 294V420Z"/>
+  <g fill="#0c485b">
+    <use href="#tando-grass" transform="translate(80 375) rotate(-18) scale(1.26)"/><use href="#tando-grass" transform="translate(134 400) rotate(21) scale(.81)"/>
+    <use href="#tando-grass" transform="translate(721 375) rotate(-17) scale(.87)"/><use href="#tando-grass" transform="translate(785 356) rotate(18) scale(1.1)"/>
+    <use href="#tando-grass" transform="translate(645 409) rotate(-5) scale(.9)"/>
+    <path d="M0 304Q23 303 36 339Q72 319 89 356Q125 347 148 387Q191 376 212 405L275 420H0ZM470 420L514 404Q546 377 577 386Q583 364 628 373Q649 347 676 357Q689 333 730 345Q769 308 806 319L840 290V420Z"/>
+  </g>
+  <g fill="#152d43">
+    <use href="#tando-grass" transform="translate(40 415) rotate(14) scale(1.12)"/><use href="#tando-grass" transform="translate(168 429) rotate(32) scale(.74)"/>
+    <use href="#tando-grass" transform="translate(600 438) rotate(-31) scale(.8)"/><use href="#tando-grass" transform="translate(748 412) rotate(-24) scale(1.14)"/>
+    <path d="M0 355Q44 359 66 387Q101 380 125 399Q153 392 179 420H0ZM530 420Q568 404 612 411Q641 384 685 394Q706 363 743 374Q787 337 840 339V420Z"/>
+  </g>
+</svg>
