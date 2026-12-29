@@ -7,7 +7,9 @@
     <title>조연수 | Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link href="fonts/type.css" rel="stylesheet" />
+    <script defer src="brain-code/brain-map.js"></script>
     <style>
          :root {
             --bg: #f6f7fc;
@@ -938,6 +940,65 @@
             .eben-case .detail .eben-feature h4 { margin-bottom: 15px }
             .eben-case h2 { font-size: clamp(29px, 8.4vw, 40px) }
         }
+        /* 브레인 코드 */
+        :is(h1, .section h2, .project h3, .project-page h2, .brain-case h3, .brain-case h4) {
+            font-family: Gmarket, Pretendard, sans-serif;
+            font-weight: 700;
+            letter-spacing: -.055em;
+        }
+        .hero h1 { line-height: 1.15 }
+        .hero-in { width: min(720px, calc(100% - 48px)); padding-block: 30px }
+        .hero .scroll { position: static; margin-top: 44px }
+        .hero-text { word-break: keep-all }
+        .brain-project brain-map, .brain-hero brain-map { display: block; width: 100%; pointer-events: none }
+        .brain-project brain-map {
+            border-radius: 12px; aspect-ratio: 1.58; background: #e7f1ff;
+            display: grid; place-items: center; overflow: hidden;
+        }
+        .brain-project brain-map svg { width: 87% }
+        brain-map svg { display: block; width: 100%; height: auto }
+        .brain-project .showcase-go, .brain-case .showcase-go { background: #3159cf }
+        .brain-project .showcase-go:hover, .brain-case .showcase-go:hover { background: #2040a9 }
+        .brain-case .showcase-download, .brain-case .badge { background: #edf2ff; color: #264da8 }
+        .brain-case .showcase-download:hover { background: #dce7ff }
+        .brain-case .detail-head { flex-wrap: wrap; gap: 12px }
+        .brain-case .detail-head .meta { font-family: Pretendard, sans-serif; font-weight: 650; font-size: 14px }
+        .brain-case .detail-head h3 { line-height: 1.4; font-size: clamp(1.3rem, 3.5vw, 1.72rem) }
+        .brain-case .detail h4 { font-size: 18px }
+        .brain-case .brain-hero {
+            margin: 28px 0 10px;
+            display: grid; grid-template-columns: 1.1fr 1fr; align-items: center;
+            padding: 15px 2% 15px 6%; background: #e7f1ff;
+            color: #172f59; border-radius: 18px;
+        }
+        .brain-hero small { color: #3159cf; font: 500 13px 'DM Mono', monospace }
+        .brain-case .detail .brain-hero h4 { font-size: clamp(23px,3vw,33px); line-height: 1.34; margin: 12px 0 18px }
+        .brain-hero a {
+            display: inline-flex; align-items: center; padding: 12px 18px;
+            border-radius: 24px; font-weight: 700; background: #1b3156; color: white
+        }
+        .brain-hero a:hover { background: #3159cf }
+        .brain-case .detail .brain-note { color: #526683; font-size: 14px; margin-top: 14px }
+        .brain-case .detail .games-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 14px 0 6px }
+        .games-list a {
+            display: inline-flex; align-items: center; gap: 7px; min-height: 44px;
+            padding: 8px 14px; border: 1px solid #d6e2f5; border-radius: 12px; color: #21385b;
+            font-size: 15px; font-weight: 650
+        }
+        .games-list a::before { content: ""; background: var(--dot); width: 11px; height: 11px; border-radius: 50% }
+        .games-list a:hover { border-color:#3159cf; color:#264da8; background:#f5f8ff }
+        .brain-case summary { color: #214cb3; cursor: pointer; font-weight: 700; padding: 16px 0 6px; margin-top: 10px }
+        .brain-case details p { margin-block: 10px }
+        @media (max-width: 650px) {
+            .brain-project brain-map { order: -1; aspect-ratio: 2; place-items: center }
+            .brain-project brain-map svg { width: 72% }
+            .brain-case .brain-hero { grid-template-columns: 1fr; padding: 18px 16px 22px; text-align: center }
+            .brain-hero brain-map { order: -1; max-width: 270px; margin: 0 auto }
+            .brain-case .detail .brain-hero h4 { margin: 8px 0 15px }
+            .brain-case .badge { white-space: normal; margin: 0 }
+            .brain-case .detail-grid { gap: 0 }
+            .games-list a { font-size: 14px; padding: 8px 10px }
+        }
     </style>
 </head>
 
@@ -993,6 +1054,19 @@
                 <div class="label">PROJECTS</div>
                 <h2>프로젝트</h2>
                 <div class="projects">
+                    <article class="project showcase-project brain-project">
+                        <div>
+                            <div class="meta">BRAIN CODE · TEAM PROJECT · 3명</div>
+                            <h3>브레인 코드</h3>
+                            <div class="role">게임 기획 · UI/UX · JavaScript 개발</div>
+                            <p>발달장애 아동을 위한 학습 보조 웹사이트입니다. 뇌 그림에서 영역을 고르면 숫자 기억, 별 찾기 등 다섯 가지 미니게임을 시작할 수 있습니다.</p>
+                            <div class="showcase-shortcuts">
+                                <a class="showcase-go" href="brain-code/index.html" target="_blank" rel="noopener noreferrer" aria-label="브레인 코드 게임 사이트 열기 (새 탭)">사이트 열기</a>
+                                <a class="more" href="#learning-detail" aria-label="브레인 코드 자세히 보기">자세히 보기</a>
+                            </div>
+                        </div>
+                        <brain-map aria-hidden="true"></brain-map>
+                    </article>
                     <article class="project showcase-project eben-project">
                         <div>
                             <div class="meta">2026.12 · UI REDESIGN</div>
@@ -1019,11 +1093,6 @@
                         </div>
                         <img src="tando.svg" alt="" width="336" height="210">
                     </article>
-                    <a class="project" href="#learning-detail">
-                        <div class="meta">2025 · TEAM PROJECT · 3명</div>
-                        <h3>장애 아동 학습 보조 웹사이트</h3>
-                        <div class="role">UI/UX · JavaScript 기반 게임 기능 전체 개발</div>
-                        <p>장애 아동의 학습 흥미를 높이기 위한 게임형 학습 보조 웹사이트입니다.</p><span class="more">자세히 보기 →</span></a>
                     <a class="project" href="#student-detail">
                         <div class="meta">TEAM GAME PROJECT · 3명 · COMPLETED</div>
                         <h3>Student Tycoon · 학생 키우기</h3>
@@ -1169,39 +1238,57 @@
     <main class="project-screen" id="project-screen" hidden>
         <div class="project-page">
             <button class="project-back" type="button">← PORTFOLIO로 돌아가기</button>
-            <section data-project-page="learning" hidden>
+            <section class="showcase-case brain-case" data-project-page="learning" hidden>
                 <div class="label">PROJECT DETAIL / 01</div>
-                <h2>장애 아동 학습 보조<br>웹사이트</h2>
+                <h2>브레인 코드</h2>
                 <article class="detail">
                     <div class="detail-head">
                         <div>
                             <div class="meta">제4회 IT 코딩 발명 아이디어 및 에세이 경진대회</div>
-                            <h3>게임으로 이어지는<br>학습 경험을 설계하다.</h3>
-                        </div><span class="badge">행복일자리운동본부이사장상 · 장려상</span></div>
-                    <h4>프로젝트 개요</h4>
-                    <p>행복일자리운동본부가 주최한 이 대회는 선천적·후천적 장애인의 일상에 실질적으로 도움이 되는 기능을 웹 또는 앱으로 구현하는 공모전이었습니다. 저희 팀은 그중에서도 <b>장애 아동의 학습 보조</b>에 초점을 맞춰, 게임 형식으로 풀이 능력을 키울 수 있는 웹사이트를 주제로 잡았습니다.</p>
-                    <p style="margin-top:14px">단순히 문제를 푸는 사이트가 아니라, 아이들이 부담 없이 즐기면서 자연스럽게 학습으로 이어질 수 있도록 게임적인 요소를 중심에 두었습니다.</p>
-                    <h4>내가 맡은 일 · UI/UX와 게임 기능 전체</h4>
-                    <p>팀은 3명이었습니다. 백엔드와 기본 프론트엔드는 선배가 맡았고, 저는 게임 기능 전체를 담당했습니다. 게임 내용, 게임 스타일, 화면 흐름과 상호작용 등 게임의 모든 부분을 구현했습니다. 모르는 부분은 ChatGPT를 적극적으로 활용해 빠르게 학습하고, 필요한 기능에 적용하며 완성도를 높였습니다.</p><img class="capture" src="learning-support-screens.png" alt="장애 아동 학습 보조 웹사이트의 주요 화면"
-                    />
+                            <h3>그림을 눌러 시작하는 학습 게임</h3>
+                        </div>
+                        <span class="badge">행복일자리운동본부이사장상 · 장려상</span>
+                    </div>
+                    <p>발달장애 아동이 그림을 보며 직접 놀이를 고를 수 있도록 기획한 3인 팀 프로젝트입니다. 저는 다섯 가지 미니게임의 규칙과 화면을 설계하고, 문제를 내는 순간부터 정답 확인과 다시 도전하기까지의 흐름을 JavaScript로 구현했습니다.</p>
+                    <div class="showcase-links">
+                        <a class="showcase-go" href="brain-code/index.html" target="_blank" rel="noopener noreferrer" aria-label="브레인 코드 사이트 열기 (새 탭)">사이트 열기 ↗</a>
+                        <a class="showcase-download" href="https://github.com/sinsoo08/brain-code" target="_blank" rel="noopener noreferrer">팀 프로젝트 GitHub ↗</a>
+                    </div>
+                    <p class="brain-note">포트폴리오 체험판에서는 가입 없이 게임을 시작할 수 있습니다. 점수와 설정은 이 브라우저에만 저장됩니다.</p>
+                    <div class="brain-hero">
+                        <div>
+                            <small>BRAIN CODE</small>
+                            <h4>동그라미 사이에<br>별이 하나 숨어 있어요.</h4>
+                            <a href="brain-code/index.html#parietal" target="_blank" rel="noopener noreferrer" aria-label="별 찾기 게임 시작하기 (새 탭)">별 찾기 해보기 ↗</a>
+                        </div>
+                        <brain-map aria-hidden="true"></brain-map>
+                    </div>
+                    <h4>게임별로 바로 시작하기</h4>
+                    <ul class="games-list" aria-label="미니게임 바로가기, 새 탭에서 열림">
+                        <li><a href="brain-code/index.html#frontal" target="_blank" rel="noopener noreferrer" style="--dot:#ff9286">숫자 기억</a></li>
+                        <li><a href="brain-code/index.html#parietal" target="_blank" rel="noopener noreferrer" style="--dot:#f4bc34">별 찾기</a></li>
+                        <li><a href="brain-code/index.html#temporal" target="_blank" rel="noopener noreferrer" style="--dot:#9c83e8">단어 기억</a></li>
+                        <li><a href="brain-code/index.html#occipital" target="_blank" rel="noopener noreferrer" style="--dot:#61a8ef">모양 찾기</a></li>
+                        <li><a href="brain-code/index.html#cerebellum" target="_blank" rel="noopener noreferrer" style="--dot:#42c4a5">반응 속도</a></li>
+                    </ul>
                     <div class="detail-grid">
                         <div>
-                            <h4>어려웠던 점</h4>
-                            <ul>
-                                <li><b>회의 일정 조율</b> — 모두 함께 모여도 각자 사정 때문에 타이밍이 맞지 않아, 진행 상황을 공유하며 개발하기가 어려웠습니다.</li>
-                                <li><b>시간 압박</b> — 게임 전체를 맡다 보니 기간 안에 모든 기능을 끝낼 수 있을지 부담이 컸습니다.</li>
-                            </ul>
+                            <h4>그림과 목록, 두 가지 선택 방법</h4>
+                            <p>뇌 그림의 각 부분을 누르면 해당 게임이 열립니다. 작은 영역을 정확히 누르기 어려운 아이도 게임을 고를 수 있도록 같은 색의 목록을 함께 배치했습니다. 키보드로도 게임을 고를 수 있습니다.</p>
                         </div>
                         <div>
-                            <h4>해결 방법</h4>
-                            <ul>
-                                <li>매일 점심시간을 고정 회의 시간으로 정하고 실습실에서 그날의 결과물을 함께 확인했습니다. 다음날 할 일을 정하는 짧고 꾸준한 루틴을 만들었습니다.</li>
-                                <li>매일 회의에서 작업 범위를 작은 단위로 쪼개고, 우선순위에 따라 하나씩 해결해 시간 압박을 줄였습니다.</li>
-                            </ul>
+                            <h4>아이마다 다른 속도에 맞춰</h4>
+                            <p>난이도에 따라 외울 숫자의 개수와 별을 찾을 칸 수가 달라집니다. 설정에서 ‘천천히 기억하기’를 켜면 아이가 숫자와 단어를 다 외운 뒤 직접 문제로 넘어갈 수 있습니다.</p>
                         </div>
                     </div>
-                    <h4>배운 점</h4>
-                    <p>완벽한 회의를 한 번 길게 하는 것보다, 짧더라도 매일 진행 상황을 맞추는 것이 협업에 더 효과적이라는 것을 배웠습니다. 또한 큰 기능을 작게 나누면 막연한 부담이 줄고, 일정 안에서 결과를 만들 수 있다는 점을 경험했습니다. 게임 UI/UX에서는 기능을 많이 넣는 것보다 아이가 다음 행동을 자연스럽게 이해하고 재미를 느끼는 흐름을 만드는 것이 중요하다는 점도 배웠습니다.</p>
+                    <details>
+                        <summary>팀에서 맡은 일과 배운 점</summary>
+                        <p>팀원들은 기본 화면과 서버를 맡았고 저는 게임의 UI와 동작을 담당했습니다. 매일 점심시간에 실습실에서 각자 만든 화면을 실행해 보고, 다음 날까지 확인할 기능을 하나씩 정했습니다. 구현 중 막히는 부분은 ChatGPT를 활용해 익혔습니다.</p>
+                        <p>다섯 게임에는 서로 다른 규칙이 있습니다. 문제를 읽고 답을 고른 뒤 결과를 확인하는 순서를 통일하면서, 새로운 게임을 열 때마다 조작법을 처음부터 배울 필요가 없도록 했습니다.</p>
+                    </details>
+                    <div class="stack" aria-label="사용 기술">
+                        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">SVG</span><span class="chip">localStorage</span>
+                    </div>
                 </article>
             </section>
             <section data-project-page="student" hidden>
@@ -1339,6 +1426,7 @@
     <script>
         const projectPages = {
             "#learning-detail": "learning",
+            "#brain-code": "learning",
             "#student-detail": "student",
             "#ansan-detail": "ansan",
             "#eben-detail": "eben"
